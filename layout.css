@@ -1,0 +1,164 @@
+header {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+main {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+footer {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+/************** forside **************/
+@media (min-width: 768px) {
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+  }
+
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    padding-top: 10px;
+    margin-left: 200px;
+    margin-right: 200px;
+  }
+  .grid_1-1 {
+    margin-left: auto;
+  }
+
+  .order {
+    order: -1;
+    margin-left: -100px;
+  }
+
+  dl.grid_1-1 {
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    gap: 10px;
+  }
+}
+
+.grid_2-1 {
+  padding-bottom: 5%;
+}
+
+/************** min comp ******************/
+@media (min-width: 768px) {
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+  }
+}
+/**************** OP system ************/
+@media (min-width: 768px) {
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+    padding-top: 10px;
+  }
+
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 10px;
+  }
+
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 10px;
+  }
+
+  .order {
+    order: -1;
+    margin-left: auto;
+  }
+}
+
+/*************** komp ****************/
+@media (min-width: 768px) {
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+    margin-top: 10px;
+  }
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+  }
+  .flex_col > :last-child {
+    margin-top: auto;
+  }
+}
+
+/************* gal ******************/
+@media (min-width: 768px) {
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: 100ch;
+    align-items: center;
+  }
+}
+
+/*********** Mobil ***********/
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.middlea {
+  grid-column: span 2;
+}
+
+.code {
+  grid-column: span 2;
+}
+
+.mac {
+  grid-column: span 2;
+}
+
+.key {
+  grid-column: span 2;
+}
+
+/************** Desktop **************/
+@media (min-width: 768px) {
+  .grid_1-1-1-1 {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+
+  .middlea {
+    grid-row: span 2;
+  }
+
+  .mac {
+    grid-column: span 1;
+  }
+
+  .key {
+    grid-column: span 3;
+  }
+
+  .grid_1-1-1-1 img {
+    object-fit: cover;
+    align-self: stretch;
+  }
+}
